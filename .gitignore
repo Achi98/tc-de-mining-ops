@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+*.zip
+*.csv
+*.jsonl
+*.parquet
+*.xlsx
+.aws/
+credentials
+config
+evidence/logs/*

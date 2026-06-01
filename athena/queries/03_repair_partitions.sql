@@ -1,0 +1,6 @@
+MSCK REPAIR TABLE tc_de_mining_ops.gold_resumen_equipos;
+MSCK REPAIR TABLE tc_de_mining_ops.gold_alertas_operativas;
+MSCK REPAIR TABLE tc_de_mining_ops.gold_alertas_sin_senal;
+MSCK REPAIR TABLE tc_de_mining_ops.gold_estado_gps_equipos;
+MSCK REPAIR TABLE tc_de_mining_ops.gold_fallas_recurrentes;
+MSCK REPAIR TABLE tc_de_mining_ops.gold_indicadores_operativos;
